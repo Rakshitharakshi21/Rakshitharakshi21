@@ -43,8 +43,12 @@ https://linkedin.com/in/rakshitha-v-471b1432b
 
 ---
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rakshitharakshi21&show_icons=true&theme=github_dark&cache_seconds=1800"/>
+## 📊 GitHub Stats
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitharakshi21&layout=compact&theme=github_dark"/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rakshitharakshi21&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitharakshi21&layout=compact&theme=tokyonight" />
 </p>
