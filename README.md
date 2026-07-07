@@ -29,26 +29,9 @@
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-C • C++ • Java • Python
-
-**Frontend**
-
-HTML • CSS • JavaScript • React
-
-**Backend**
-
-Node.js • Express.js
-
-**Database**
-
-MongoDB • MySQL
-
-**Tools**
-
-Git • GitHub • Docker • VS Code • Postman
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,javascript,react,nodejs,express,mongodb,mysql,git,github,docker,vscode,postman&perline=8" />
+</p>
 ---
 
 ## 🚀 Featured Projects
