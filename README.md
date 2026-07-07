@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there 👋, I'm Rakshitha V
 
-<!--
-**Rakshitharakshi21/Rakshitharakshi21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Engineering Student
+### 🚀 Full Stack Developer (MERN)
+### 🤖 AI Enthusiast
+### 🏆 Competitive Programmer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+🎓 B.E. Computer Science Engineering Student
+
+💻 Passionate about Full Stack Development
+
+🤖 Love building AI-powered applications
+
+📚 Solved 400+ LeetCode Problems
+
+⭐ CodeChef 2★
+
+🚀 Smart Hack 2025 Finalist
+
+☁️ Currently learning Cloud Computing & AI
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+C • C++ • Java • Python
+
+**Frontend**
+
+HTML • CSS • JavaScript • React
+
+**Backend**
+
+Node.js • Express.js
+
+**Database**
+
+MongoDB • MySQL
+
+**Tools**
+
+Git • GitHub • Docker • VS Code • Postman
+
+---
+
+## 🚀 Featured Projects
+
+🤖 AI Resume Analyzer
+
+📊 ReviewBot – AI Review Analyzer
+
+🛒 E-Commerce Microservices Platform
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: rakshithasv06@gmail.com
+
+💼 LinkedIn:
+https://linkedin.com/in/rakshitha-v-471b1432b
