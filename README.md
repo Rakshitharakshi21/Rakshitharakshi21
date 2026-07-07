@@ -60,3 +60,9 @@ https://linkedin.com/in/rakshitha-v-471b1432b
 
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitharakshi21&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Rakshitharakshi21&theme=tokyonight&hide_border=true"/>
+</p>
